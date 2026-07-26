@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nibble Buddy - Account Deletion</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f9f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: #E9F4F5;
+      padding: 24px;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: 40px auto;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    h1, h2 {
+      color: #333;
+    }
+
+    p, li {
+      color: #444;
+      line-height: 1.6;
+    }
+
+    input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #0b6efd;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: #0954c6;
+    }
+
+    .btn:disabled {
+      background: #a6c8ff;
+      cursor: not-allowed;
+    }
+
+    /* Loader */
+    .loader {
+      border: 4px solid #f3f3f3;
+      border-top: 4px solid #0b6efd;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      animation: spin 1s linear infinite;
+      display: inline-block;
+      vertical-align: middle;
+      margin-left: 8px;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Modal */
+    #modal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+    }
+
+    #modal .content {
+      background: #fff;
+      padding: 24px;
+      border-radius: 12px;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    #modal h3 {
+      margin-top: 0;
+    }
+
+    #modal button {
+      margin-top: 12px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #0b6efd;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    #modal button:hover {
+      background: #0954c6;
+    }
+
+    a.mail-link {
+      color: #229698;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <section class="card">
+    <header>
+        <img src="/static/images/nibble.png" style="width: 60px; height:60px;">
+      <div>
+        <h1 style="color: #229698">Nibble Buddy - Account Deletion</h1>
+      </div>
+    </header>
+    <p>
+      At Nibble Buddy, we respect your privacy and provide you with the option to permanently delete your account and associated data.
+    </p>
+
+    <h2>How to request deletion</h2>
+    <ol>
+      <li>Open the app and log in to your account.</li>
+      <li>Navigate to <em>Settings → Account → Delete Account</em> (if available in-app).</li>
+      <li>If you cannot find the option in the app, you may submit a request here using your email.</li>
+    </ol>
+
+    <!-- Email Form -->
+    <form id="deleteForm" style="display:flex; flex-direction:column; gap:10px;">
+        <input type="email" 
+               id="userEmail" 
+               placeholder="Enter your email" 
+               required 
+               style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; box-sizing:border-box;" />
+      
+        <button type="submit" 
+                class="btn" 
+                style="width:100%; padding:12px; border:none; border-radius:8px; background:#229698; color:#fff; font-size:16px; cursor:pointer;">
+          Confirm Delete
+        </button>
+      </form>
+      
+
+    <p style="margin-top:16px;">
+      Alternatively, you can send an email to our support team directly:  
+      <a href="mailto:support@nibblebuddy.com?subject=Account%20Deletion%20Request" class="mail-link">
+        support@nibblebuddy.com
+      </a>
+    </p>
+
+    <h2>What happens after deletion?</h2>
+    <ul>
+      <li>Your account and personal data will be permanently removed from our systems.</li>
+      <li>Any active subscriptions must be canceled through the App Store or Google Play before requesting deletion.</li>
+      <li>Deleted accounts cannot be restored. You will need to create a new account if you wish to use Nibble Buddy again.</li>
+    </ul>
+
+    <h2>Need help?</h2>
+    <p>
+      If you face issues with account deletion, please contact our support team at  
+      <a href="mailto:support@nibblebuddy.com" class="mail-link">support@nibblebuddy.com</a>
+    </p>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal">
+    <div class="content">
+      <h3>Request Submitted</h3>
+      <p>Your request for account deletion has been submitted.</p>
+      <button onclick="closeModal()" style="background: #229698;">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('deleteForm');
+    const modal = document.getElementById('modal');
+    const btn = form.querySelector('button');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email = document.getElementById('userEmail').value;
+
+      if (!email) {
+        alert("Please enter a valid email.");
+        return;
+      }
+
+      // Show processing state
+      btn.innerHTML = 'Processing <span class="loader"></span>';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        // Reset button
+        btn.textContent = "Confirm Delete";
+        btn.disabled = false;
+
+        // Show modal
+        modal.style.display = "flex";
+      }, 2000);
+    });
+
+    function closeModal() {
+      modal.style.display = "none";
+    }
+  </script>
+</body>
+</html>

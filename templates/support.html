@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nibble Buddy — Support</title>
+  <meta name="description" content="Support & contact information for Nibble Buddy — subscriptions, billing, technical support, and SBOM." />
+  <style>
+    :root{
+      --bg:#f7f9fb;
+      --card:#ffffff;
+      --accent:#0b6efd;
+      --muted:#6b7280;
+      --radius:12px;
+      --max:900px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg, var(--bg), #fff);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      min-height:100vh;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max);
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:20px;
+    }
+    .logo{
+      width:56px;
+      height:56px;
+      border-radius:10px;
+      background:linear-gradient(135deg,#0B6EFD,#7C3AED);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:20px;
+      box-shadow:0 6px 18px rgba(11,110,253,0.12);
+    }
+    h1{margin:0;font-size:20px}
+    p.lead{margin:2px 0 0;color:var(--muted);}
+    main{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns:1fr;
+      gap:16px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:0 6px 20px rgba(15,23,42,0.06);
+    }
+    .grid-2{
+      display:grid;
+      gap:12px;
+      grid-template-columns:1fr 320px;
+    }
+    .muted{color:var(--muted);font-size:14px}
+    .contact-row{display:flex;align-items:center;gap:12px;margin:8px 0}
+    .contact-row svg{flex:0 0 18px}
+    a.link{color:var(--accent);text-decoration:none}
+    .kbd{background:#eef2ff;color:#0b6efd;padding:6px 8px;border-radius:8px;font-weight:600;font-size:13px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:800px){
+      .grid-2{grid-template-columns:1fr}
+    }
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#f1f5f9;color:#0f172a;font-weight:600;font-size:13px}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .btn{
+      display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600;
+    }
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,110,253,0.12)}
+    .small{font-size:13px;color:var(--muted)}
+    pre.sbom{background:#0b1220;color:#dbeafe;padding:12px;border-radius:8px;overflow:auto;font-size:13px}
+  </style>
+  <!-- JSON-LD structured data for App -> Support contact (replace placeholders) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Nibble Buddy Support",
+    "url": "https://support.nibblebuddy.com/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nibble Buddy",
+      "url": "https://nibblebuddy.com"
+    },
+    "potentialAction": {
+      "@type": "ContactAction",
+      "target": "mailto:support@nibblebuddy.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <img src="/static/images/nibble.png" style="width: 60px; height:60px;">
+      <div>
+        <h1 style="color: #229698">Nibble Buddy — Support</h1>
+        <p class="lead">Contact, billing & technical support for Nibble Buddy (subscriptions supported)</p>
+      </div>
+    </header>
+    <main>
+      <section class="card" style="background:#E9F4F5;">
+        <strong>Need help?</strong>
+        <p class="muted">For issues with the app, subscription billing, or reporting bugs, use the contact options below. We aim to respond within 48 hours on business days.</p>
+        <div style="margin-top:12px;" class="grid-2">
+          <div>
+            <h3 style="margin:0 0 6px">Contact Information</h3>
+            <div class="contact-row">
+            <img src="/static/images/location.png" style="width: 20px; height:20px;">
+              <!-- <div>
+                <div class="small">Legal / mailing address</div>
+                <p style="color: #229698;">
+                  123 Example Street, Suite 400, City, Country</p>
+              </div> -->
+              <div>
+                <div class="small">Legal / mailing address</div>
+                <div><a class="link" href="tel:+1234567890" style="color:#229698;"> 
+                  Itservon Inc. 84 Aldgate Ave Stoney Creek - L8J 0J1 Canada (CA)</a></div>
+              </div>
+            </div>
+            <div class="contact-row" style="margin-top:20px; margin-bottom: 20px;">
+            <img src="/static/images/telephone.png" style="width: 20px; height:20px;">
+              <div>
+                <div class="small">Phone</div>
+                <div><a class="link" href="tel:+14163121749" style="color:#229698;">+14163121749</a></div>
+              </div>
+            </div>
+            <div class="contact-row" style="margin-bottom:6px">
+              <img src="/static/images/mail.png" style="width: 20px; height:20px;">
+              <div>
+                <div class="small">Email</div>
+                <div><a class="link" href="mailto:support@nibblebuddy.com" style="color:#229698;">support@nibblebuddy.com</a></div>
+              </div>
+            </div>
+            <div style="margin-top:35px" class="actions">
+              <a class="btn" href="mailto:support@nibblebuddy.com" style="background: #229698;">Email Support</a>
+              <a class="btn ghost" href="tel:+14163121749" style="color:#229698;">Call Support</a>
+            </div>
+            <p class="small" style="margin-top:12px">
+              For urgent subscription or billing issues, please include your Google Play Order ID and the device email used for the purchase.
+            </p>
+          </div>
+          <aside>
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <div class="pill" style="background-color:#229698; color:#fff; border-radius: 6px;">Subscriptions: supported</div>
+              <div class="card small" style="padding:12px;background:#f8fafc;">
+                <strong>Billing & Refunds</strong>
+                <p class="small" style="margin:6px 0 0">
+                  Subscriptions are handled via Google Play. For refunds or cancellations, users should visit their Google Play subscriptions page. If additional support is required, contact us with the Play order ID.
+                </p>
+              </div>
+             
+              <div class="card small" style="padding:12px;">
+                <strong>Legal & Policies</strong>
+                <p class="small" style="margin:6px 0 6px">
+                  Privacy Policy and Terms of Service should be linked from the App Store metadata. Replace the links below with your published policies.
+                </p>
+                <div class="small">
+                  <a href="http://3.208.12.248/privacy_policy/" target="_blank" rel="noopener noreferrer" style="color:#229698;">
+                    Privacy Policy
+                  </a><br />
+                  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer" style="color:#229698;">
+                    Terms of Service
+                  </a>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section class="card" aria-labelledby="how-we-help" style="background: #E9F4F5;">
+        <h3 id="how-we-help">How we can help</h3>
+        <ul class="small" style="margin:8px 0 0;padding-left:18px;line-height:1.6">
+          <li>Technical issues with the app (crashes, playback problems, detection errors) — include device model and OS version.</li>
+          <li>Subscription & billing inquiries — include Google Play order ID and time of purchase.</li>
+          <li>Feature requests or general feedback — describe the use case and expected behavior.</li>
+          <li>Privacy or data deletion requests — indicate the account email and relevant details.</li>
+        </ul>
+      </section>
+     
+    </main>
+    <footer>
+      © <span id="year"></span> Nibble Buddy. All rights reserved. — For support, email <a class="link" href="mailto:support@nibblebuddy.com" style="color:#229698;">support@nibblebuddy.com</a>
+    </footer>
+  </div>
+  <script>
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Nibble Buddy</title>
+  <meta name="description" content="Privacy Policy for Nibble Buddy — what data we collect, why, and how users can exercise their rights." />
+  <style>
+    :root{
+      --bg:#f9fbff; --card:#fff; --accent:#0b6efd; --muted:#6b7280; --radius:12px; --max:900px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;padding:28px;background:var(--bg);color:#071033;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--max);margin:0 auto}
+    header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#0b6efd,#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{margin:0 0 6px;font-size:20px}
+    p.lead{margin:0;color:var(--muted)}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(15,23,42,0.06);margin-bottom:12px}
+    h2{margin:12px 0 8px;font-size:16px}
+    p{margin:8px 0;color:#0f172a;line-height:1.5}
+    ul{margin:8px 0 8px 20px;color:#0f172a}
+    .muted{color:var(--muted);font-size:14px}
+    a{color:var(--accent)}
+    footer{margin-top:12px;color:var(--muted);font-size:13px;text-align:center}
+    code.k{background:#eef2ff;padding:4px 8px;border-radius:6px;color:#0b6efd}
+    @media (max-width:640px){body{padding:18px}}
+  </style>
+
+  <!-- JSON-LD contact info (replace placeholders) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Nibble Buddy",
+    "url":"https://nibblebuddy.example.com",
+    "contactPoint":[
+      {
+        "@type":"ContactPoint",
+        "contactType":"customer support",
+        "email":"support@nibblebuddy.com",
+        "telephone":"+1-234-567-890"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+        <img src="/static/images/nibble.png" style="width: 60px; height:60px;">
+      <div>
+        <h1 style="color: #229698">Privacy Policy — Nibble Buddy</h1>
+        <p class="lead">Effective date: <strong id="effectiveDate">REPLACE_WITH_EFFECTIVE_DATE</strong></p>
+      </div>
+    </header>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Overview</h2>
+      <p>Nibble Buddy ("we", "us", "our") provides a mobile application that helps users track and manage eating behaviors. This Privacy Policy explains what personal data we collect, why we collect it, how we use and share it, and the choices you have. This policy applies to data collected through our mobile application and related services.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Information We Collect</h2>
+      <p>We only collect the minimum information necessary to provide the app features and subscription services. Depending on how you use the app, we may collect the following categories:</p>
+      <ul>
+        <li><strong>Account Information:</strong> Email address, display name (if you create an account).</li>
+        <li><strong>Device & Usage Data:</strong> Device model, OS version, app version, crash logs, anonymized usage metrics for analytics and improvements.</li>
+        <li><strong>Camera Data & On-device Analysis:</strong> The app uses the device camera for face / lips / hand detection to provide features. <em>Camera frames are processed locally on the device</em> (on-device detection) and are not uploaded to our servers unless you explicitly opt into a cloud feature. We may collect detection results (e.g., boolean flags like <code class="k">isEating</code> or <code class="k">handDetected</code>) for analytics if you consent.</li>
+        <li><strong>Purchase & Billing Data:</strong> When you subscribe via Google Play, we receive a confirmation of purchase (order ID) and may store that order ID to validate the subscription. All payments and refunds are handled by Google Play; we do not store your payment card information.</li>
+        <li><strong>Support & Communications:</strong> Email and messages you provide when contacting support.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>How We Use Your Data</h2>
+      <ul>
+        <li>To provide and improve the app’s features (including on-device detection functionality).</li>
+        <li>To manage subscriptions, validate purchases, and handle refunds via Google Play.</li>
+        <li>To respond to support requests and contact you about account or billing issues.</li>
+        <li>To analyze usage patterns and diagnose crashes (aggregated/anonymized analytics).</li>
+        <li>To comply with legal obligations.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>On-Device vs Server Processing</h2>
+      <p><strong>On-device processing:</strong> Face, lips, and hand detection are primarily performed on the user’s device using local ML libraries (e.g., MediaPipe, ML Kit). Camera frames are processed locally and are not transmitted to our servers by default.</p>
+      <p><strong>Server processing:</strong> If you explicitly enable cloud features (none by default), camera frames may be uploaded for remote processing — in that case you will be informed and asked for explicit consent.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Third-Party Services & Analytics</h2>
+      <p>We may use third-party services for analytics, crash reporting, and payment processing. These providers may process data on our behalf. Typical providers include:</p>
+      <ul>
+        <li>Google Play (purchases & subscriptions)</li>
+        <li>Crash/analytics providers (e.g., Firebase Crashlytics, Google Analytics) — we use aggregated/anonymized data only.</li>
+      </ul>
+      <p>We do not share camera frames with third parties unless you opt into a cloud-based feature and explicitly consent.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Data Retention</h2>
+      <p>We retain personal data only as long as necessary to provide the services, comply with legal obligations, resolve disputes, and enforce agreements. Detection results stored for analytics are retained in aggregated or anonymized form. Billing records (e.g., order IDs) are retained as required for subscription validation and tax/accounting purposes.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Your Rights</h2>
+      <p>Depending on your jurisdiction, you may have rights including access, correction, deletion, data portability, and objection to certain processing. To exercise your rights or request data deletion, contact us at <a href="mailto:support@nibblebuddy.com">support@nibblebuddy.com</a>. We will respond to verifiable requests in accordance with applicable law.</p>
+
+      <h3>GDPR (EU residents)</h3>
+      <p>If you are in the European Economic Area (EEA), you may request access, rectification, erasure, restriction, or portability of your personal data. You can also lodge a complaint with a supervisory authority.</p>
+
+      <h3>CCPA (California residents)</h3>
+      <p>California residents have the right to request disclosure of categories of personal information collected, sold, or shared; request deletion; and opt out of the sale of personal information. We do not sell personal information as defined by CCPA without your consent.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Children’s Privacy</h2>
+      <p>Nibble Buddy is not intended for children under 13 (or higher age if required by local law). We do not knowingly collect personal data from children under that age. If you believe we have collected data from a child, please contact us and we will promptly delete it.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Security</h2>
+      <p>We implement reasonable administrative, technical, and physical safeguards to protect your data. However, no method of transmission or storage is 100% secure. If a breach affecting your personal data occurs, we will notify you and authorities as required by law.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>International Transfers</h2>
+      <p>Your data may be processed in countries other than your own. Where required, we implement appropriate safeguards to protect your data in accordance with applicable law.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Changes to this Policy</h2>
+      <p>We may update this Privacy Policy periodically. When we do, we will post the updated policy here and update the effective date. For material changes, we will provide more prominent notice (e.g., in-app notification or email) when appropriate.</p>
+    </section>
+
+    <section class="card" style="background:#E9F4F5;">
+      <h2>Contact Us</h2>
+      <p>If you have questions, requests, or concerns regarding this policy or our data practices, contact:</p>
+      <p>
+        <strong>Nibble Buddy</strong><br>
+        Legal address: <em>Itservon Inc. 84 Aldgate Ave Stoney Creek - L8J 0J1 Canada (CA)</em><br>
+        Email: <a href="mailto:support@nibblebuddy.com">support@nibblebuddy.com</a><br>
+        Phone: <a href="tel:+1234567890">+14163121749</a>
+      </p>
+      <p class="muted">For subscription billing issues, please include your Google Play order ID in any support request.</p>
+    </section>
+
+    <footer>
+      <p class="muted">© <span id="year"></span> Nibble Buddy</p>
+    </footer>
+  </div>
+
+  <script>
+    // Set year and default effective date if needed
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const el = document.getElementById('effectiveDate');
+    if (el && el.textContent.includes('REPLACE')) {
+      el.textContent = new Date().toISOString().split('T')[0]; // default to today (replace before publish)
+    }
+  </script>
+</body>
+</html>

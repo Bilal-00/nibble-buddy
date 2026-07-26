@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Success</title>
+</head>
+<body>
+    <h1>Thank you for your payment!</h1>
+
+    {% if session %}
+        <p>Session ID: {{ session.id }}</p>
+        <p>Email: {{ session.customer_details.email }}</p>
+        <p>Amount Paid: ${{ session.amount_total|divisibleby:100 }}</p>
+    {% elif message %}
+        <p>{{ message }}</p>
+    {% else %}
+        <p>No payment details found.</p>
+    {% endif %}
+</body>
+</html>
+
